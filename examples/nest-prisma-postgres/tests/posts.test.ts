@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import request from 'supertest';
-import { expectQueryBudget, QueryBudgetExceededError } from '@erickmorales/nest-query-budget';
+import { expectQueryBudget, QueryBudgetExceededError } from '@erickmorales91/nest-query-budget';
 import { createApp, prisma } from '../src/main.js';
 import type { INestApplication } from '@nestjs/common';
 

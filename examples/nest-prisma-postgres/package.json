@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@erickmorales/nest-query-budget": "file:../..",
+    "@erickmorales91/nest-query-budget": "file:../..",
     "@nestjs/common": "^11.1.5",
     "@nestjs/core": "^11.1.5",
     "@nestjs/platform-express": "^11.1.5",

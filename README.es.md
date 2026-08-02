@@ -31,14 +31,14 @@ La versión `0.1.0` se centra en medición y aserciones para Prisma:
 ## Instalación
 
 ```bash
-npm install --save-dev @erickmorales/nest-query-budget
+npm install --save-dev @erickmorales91/nest-query-budget
 ```
 
 ## Configuración de Prisma
 
 ```ts
 import { PrismaClient } from '@prisma/client';
-import { instrumentPrismaClient } from '@erickmorales/nest-query-budget';
+import { instrumentPrismaClient } from '@erickmorales91/nest-query-budget';
 
 const prisma = instrumentPrismaClient(
   new PrismaClient({
@@ -75,7 +75,7 @@ secuencia no aparece.
 ## Uso básico
 
 ```ts
-import { expectQueryBudget } from '@erickmorales/nest-query-budget';
+import { expectQueryBudget } from '@erickmorales91/nest-query-budget';
 
 await expectQueryBudget({
   maxQueries: 6,
@@ -141,7 +141,7 @@ El módulo vive en el subpath `/nest`, para que importar la raíz no arrastre
 `@nestjs/common`:
 
 ```ts
-import { QueryBudgetModule } from '@erickmorales/nest-query-budget/nest';
+import { QueryBudgetModule } from '@erickmorales91/nest-query-budget/nest';
 
 QueryBudgetModule.forRoot({
   slowQueryThresholdMs: 100,

@@ -1,5 +1,5 @@
 {
-  "name": "@erickmorales/nest-query-budget",
+  "name": "@erickmorales91/nest-query-budget",
   "version": "0.1.0",
   "description": "Define and enforce database query budgets in NestJS tests to detect excessive, duplicated, repeated, and slow queries before production.",
   "type": "module",
