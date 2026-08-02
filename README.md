@@ -31,7 +31,7 @@ Version `0.1.0` focuses on measurement and assertion for Prisma:
 ## Installation
 
 ```bash
-npm install --save-dev @erickmorales/nest-query-budget
+npm install --save-dev @erickmorales91/nest-query-budget
 ```
 
 Peer dependencies (install in your app as needed):
@@ -47,7 +47,7 @@ Enable query events and instrument the client:
 
 ```ts
 import { PrismaClient } from '@prisma/client';
-import { instrumentPrismaClient } from '@erickmorales/nest-query-budget';
+import { instrumentPrismaClient } from '@erickmorales91/nest-query-budget';
 
 const prisma = instrumentPrismaClient(
   new PrismaClient({
@@ -94,7 +94,7 @@ the gap, or measure your scopes sequentially to avoid it.
 ## Basic usage
 
 ```ts
-import { expectQueryBudget } from '@erickmorales/nest-query-budget';
+import { expectQueryBudget } from '@erickmorales91/nest-query-budget';
 
 await expectQueryBudget({
   maxQueries: 6,
@@ -120,7 +120,7 @@ await expectQueryBudget({ maxQueries: 3 }).run(() =>
 ## Measure without asserting
 
 ```ts
-import { measureQueryBudget } from '@erickmorales/nest-query-budget';
+import { measureQueryBudget } from '@erickmorales91/nest-query-budget';
 
 const result = await measureQueryBudget(async () => {
   await ordersService.findAll();
@@ -249,7 +249,7 @@ in `@nestjs/common`:
 
 ```ts
 import { Module } from '@nestjs/common';
-import { QueryBudgetModule } from '@erickmorales/nest-query-budget/nest';
+import { QueryBudgetModule } from '@erickmorales91/nest-query-budget/nest';
 
 @Module({
   imports: [

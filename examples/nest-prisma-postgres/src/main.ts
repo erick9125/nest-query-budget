@@ -4,8 +4,8 @@ import { NestFactory } from '@nestjs/core';
 import { PrismaClient } from '@prisma/client';
 // El módulo de Nest vive en el subpath `/nest`: así importar la raíz no arrastra
 // `@nestjs/common`, que es una peer opcional del paquete.
-import { instrumentPrismaClient } from '@erickmorales/nest-query-budget';
-import { QueryBudgetModule } from '@erickmorales/nest-query-budget/nest';
+import { instrumentPrismaClient } from '@erickmorales91/nest-query-budget';
+import { QueryBudgetModule } from '@erickmorales91/nest-query-budget/nest';
 
 const basePrisma = new PrismaClient({
   log: [

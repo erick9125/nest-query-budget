@@ -1,4 +1,4 @@
-// Subpath `@erickmorales/nest-query-budget/nest`: requiere `@nestjs/common`.
+// Subpath `@erickmorales91/nest-query-budget/nest`: requiere `@nestjs/common`.
 
 export { QueryBudgetModule } from './query-budget.module.js';
 export type {
