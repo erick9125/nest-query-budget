@@ -1,0 +1,18 @@
+{
+  // El tsconfig de la raíz excluye `examples/`, así que este ejemplo necesita el
+  // suyo. Sin `experimentalDecorators`, esbuild compila `@Injectable()` y
+  // `@Controller()` como decoradores TC39 y Nest falla al arrancar las rutas.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts"]
+}
